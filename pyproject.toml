@@ -1,0 +1,23 @@
+[project]
+name = "comfyui-h3-bridge"
+description = "ComfyUI custom node for video bridge generation, head cuts, loops, and retakes with timeline trimming, waveform view, and overlap blending."
+version = "0.1.0"
+license = { file = "LICENSE" }
+dependencies = [
+    "numpy",
+    "Pillow",
+    "opencv-python",
+]
+
+[project.urls]
+Repository = "https://github.com/javawock7618/ComfyUI-H3-Bridge"
+
+[tool.comfy]
+PublisherId = "javawock7618"
+DisplayName = "ComfyUI-H3-Bridge"
+Icon = ""
+includes = [
+    "web",
+    "workflows",
+    "assets",
+]
