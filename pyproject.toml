@@ -2,7 +2,7 @@
 [project]
 name = "comfyui-h3-bridge" # Unique identifier for your node. Immutable after creation.
 description = "ComfyUI custom node for video bridge generation, head cuts, loops, and retakes with timeline trimming, waveform view, and overlap blending."
-version = "0.1.0" # Custom Node version. Must be semantically versioned.
+version = "0.2.0" # Custom Node version. Must be semantically versioned.
 license = { file = "LICENSE" }
 dependencies  = ["numpy", "Pillow", "opencv-python",] # Filled in from requirements.txt
 
